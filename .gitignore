@@ -1,0 +1,10 @@
+/output/
+/baseline-*/
+/config.baseline-*
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.pickle
+neat-checkpoint-*
+.DS_Store
+Thumbs.db

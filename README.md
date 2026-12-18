@@ -2,11 +2,9 @@
 
 Zwei Kräfte, ein Pendel und eine einzige Vorgabe. Je länger das Pendel möglichst senkrecht nach oben zeigt, desto mehr Punkte gibt es. Wann das Netz Schwung holt, bremst oder gegensteuert, findet es selbst heraus.
 
-**Schlägst du die 949,50 Punkte?** Öffne [pendulum-949.blend](examples/pendulum-949.blend) in Blender und drücke die Leertaste. Die Animation des bisherigen Rekords lässt sich ohne Training abspielen. Die [Ergebnisse aller 100 Generationen](examples/training.json) zeigen den Sprung von 786,53 auf 949,50 Punkte in Generation 70.
-
 ## Selbst ausprobieren
 
-1. Lade das Repository über **Code → Download ZIP** herunter und entpacke es vollständig. Getestet mit **Blender 4.5.4 LTS**. Python und alle benötigten Pakete sind schon dabei.
+1. Getestet mit **Blender 4.5.4 LTS**. Python und alle benötigten Pakete sind schon dabei.
 2. Öffne `start.blend` in Blender. Wechsle in den **Text Editor**, wähle den Text **Main** und drücke dort **Alt + P**. Während des Trainings ist die Blender-Oberfläche beschäftigt.
 3. Drücke nach dem Training die **Leertaste**. Die Animation liegt auch in `output/replay.blend`. Ein neuer Lauf ersetzt die Ergebnisse in `output/`. Das Beispiel in `examples/` bleibt erhalten.
 
